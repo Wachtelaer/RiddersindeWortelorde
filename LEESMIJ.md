@@ -61,5 +61,6 @@ Open het juiste bestand in een teksteditor (bv. Kladblok of VS Code). Gebruik "Z
 - **Tijdlijn**: in `ridders-in-de-wortelorde.html` is elk moment een `<li>` binnen `<ol class="htl-track">`. Met `class="key"` wordt het jaartal in brons uitgelicht.
 - **Veiling**: elke kavel is een `<article class="lot">` in `veiling.html` (foto in `assets/veiling/`, link naar het product in Shopify).
   De galerij is een momentopname: wijzigen de kavels in Shopify, laat de pagina dan opnieuw opbouwen of pas de kaartjes met de hand aan.
+  De einddatum staat in `veiling.html` (zichtbare tekst en `data-end="2027-02-14T23:59:59+01:00"`); na die datum tonen de knoppen vanzelf "Afgelopen".
   Krijgt de webwinkel een eigen domein, vervang dan `https://0jfaxc-7d.myshopify.com` in `veiling.html`.
 - **Menu**: het menu en de zijbalk "Lees ook" staan bovenaan in elke pagina. Voeg je een pagina toe, pas ze dan in alle pagina's aan.

@@ -26,6 +26,19 @@ if(cd){
   tick();setInterval(tick,30000);
 }
 
+// Veiling: aftelklok tot het einde van de veiling; daarna gaan de biedknoppen dicht
+const vc=$('#veilingCountdown');
+if(vc){
+  const end=new Date(vc.dataset.end);
+  const tick=()=>{const d=end-new Date();
+    if(d<=0){
+      vc.innerHTML='<div style="min-width:auto"><strong>Afgelopen</strong><span>bedankt aan alle bieders</span></div>';
+      $$('.lot-foot .btn').forEach(b=>{b.textContent='Afgelopen';b.removeAttribute('href');b.classList.add('is-closed');b.setAttribute('aria-disabled','true')});
+      return true}
+    vc.innerHTML=[[Math.floor(d/864e5),'dagen'],[Math.floor(d/36e5)%24,'uren'],[Math.floor(d/6e4)%60,'min']].map(([n,l])=>`<div><strong>${n}</strong><span>${l}</span></div>`).join('')};
+  if(!tick()){const t=setInterval(()=>{if(tick())clearInterval(t)},30000)}
+}
+
 // Slider
 const slides=$$('#slider img'),dots=$('#dots');
 if(slides.length&&dots){

@@ -275,6 +275,14 @@ footer ul{list-style:none;padding:0;margin:0;line-height:2}
 .lot-price{font-family:var(--serif);font-weight:700;font-size:1.3rem;line-height:1.1}
 .lot-price small{display:block;font-family:Inter,Arial,sans-serif;font-weight:500;font-size:.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
 
+/* veiling: einddatum + aftelklok in een donker blok zoals het paneel */
+.veiling-end{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;margin:0 0 22px;padding:16px 20px;border-radius:8px;
+  background:linear-gradient(#4a443b,#36312a);color:#eeebe7;box-shadow:var(--shadow)}
+.veiling-end .cd-label{margin:0;font-size:.9rem;color:#c7bfb2}
+.veiling-end .cd-label b{display:block;color:#fff;font-family:var(--serif);font-size:1.25rem;font-weight:400}
+.veiling-end .countdown{margin-top:0}
+.lot-foot .btn.is-closed{opacity:.55;pointer-events:none}
+
 /* aftelklok onderaan het donkere paneel */
 .panel-countdown{display:block;margin-top:auto;padding-top:16px;border-top:1px solid rgba(255,255,255,.15);color:#eeebe7;text-decoration:none}
 .panel-countdown .cd-label{display:block;font-size:.85rem;color:#c7bfb2}
