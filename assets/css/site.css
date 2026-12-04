@@ -263,11 +263,14 @@ footer ul{list-style:none;padding:0;margin:0;line-height:2}
 .veiling-intro{color:var(--muted);max-width:62ch;margin:0 0 22px}
 .lots{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}
 .lot{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:0 0 1px 1px rgba(0,0,0,.04)}
-.lot img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;background:#ddd;cursor:zoom-in}
+.lot img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;background:#ddd;cursor:zoom-in}
 .lot-body{display:flex;flex-direction:column;flex:1;padding:14px 16px 16px}
 .lot h3{font-family:var(--serif);font-size:1.18rem;margin:0}
 .lot-artist{margin:.15em 0 .6em;font-family:var(--serif);font-style:italic;color:var(--taupe-2)}
 .lot-blurb{margin:0 0 .8em;font-size:.92rem;color:#33433b}
+.lot-more{margin:0 0 .8em;font-size:.92rem;color:#33433b}
+.lot-more summary{cursor:pointer;color:var(--taupe-2);font-weight:600;font-size:.85rem}
+.lot-more p{margin:.5em 0 0}
 .lot-specs{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;margin:0 0 14px;font-size:.85rem}
 .lot-specs dt{color:var(--muted)}
 .lot-specs dd{margin:0}
