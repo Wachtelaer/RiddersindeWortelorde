@@ -268,9 +268,13 @@ footer ul{list-style:none;padding:0;margin:0;line-height:2}
 .lot h3{font-family:var(--serif);font-size:1.18rem;margin:0}
 .lot-artist{margin:.15em 0 .6em;font-family:var(--serif);font-style:italic;color:var(--taupe-2)}
 .lot-blurb{margin:0 0 .8em;font-size:.92rem;color:#33433b}
-.lot-more{margin:0 0 .8em;font-size:.92rem;color:#33433b}
-.lot-more summary{cursor:pointer;color:var(--taupe-2);font-weight:600;font-size:.85rem}
-.lot-more p{margin:.5em 0 0}
+.lot-more{font-size:.92rem;color:#33433b}
+.lot-more p{margin:0 0 .8em}
+.lot-toggle{align-self:flex-start;display:inline-flex;align-items:center;gap:.35em;margin:-.3em 0 .9em;padding:2px 0;border:0;background:none;font:inherit;font-size:.88rem;font-weight:600;color:var(--carrot);cursor:pointer}
+.lot-toggle::after{content:"\25BE";transition:transform .2s}
+.lot-toggle[aria-expanded="true"]::after{transform:rotate(180deg)}
+.lot-toggle:hover{text-decoration:underline}
+.lot-toggle:focus-visible{outline:2px solid var(--carrot);outline-offset:2px;border-radius:4px}
 .lot-specs{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;margin:0 0 14px;font-size:.85rem}
 .lot-specs dt{color:var(--muted)}
 .lot-specs dd{margin:0}

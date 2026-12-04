@@ -93,6 +93,9 @@ if(lb){
   document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('open')});
 }
 
+// Veiling: Lees meer / Minder tonen
+document.addEventListener('click',e=>{const b=e.target.closest('.lot-toggle');if(!b)return;const m=document.getElementById(b.getAttribute('aria-controls'));if(!m)return;const open=m.hidden;m.hidden=!open;b.setAttribute('aria-expanded',String(open));b.textContent=open?'Minder tonen':'Lees meer';});
+
 // Rustig invliegen bij scrollen
 const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
 $$('.reveal').forEach(el=>io.observe(el));
