@@ -320,3 +320,5 @@ footer ul{list-style:none;padding:0;margin:0;line-height:2}
 .coming-soon p{max-width:52ch;margin:0 auto 20px}
 .coming-soon .btn-primary{background:#eeebe7;color:#3b352b}
 .coming-soon .btn-primary:hover{background:#fff}
+.lot-price .lot-bids{display:block;font-family:Inter,Arial,sans-serif;font-weight:400;font-size:.72rem;color:var(--muted);margin-top:3px}
+.lot-price.has-bid small{color:var(--carrot)}

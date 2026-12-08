@@ -1,0 +1,49 @@
+{
+ "bijgewerkt": "2026-12-08T07:42:05+00:00",
+ "kavels": {
+  "kavel-1-appel-grien": {
+   "bod": null,
+   "aantal": 0
+  },
+  "kavel-2-hieele-hans-grien": {
+   "bod": 200.0,
+   "aantal": 1
+  },
+  "kavel-3-oos-nienof": {
+   "bod": null,
+   "aantal": 0
+  },
+  "kavel-4-wettelmania": {
+   "bod": null,
+   "aantal": 0
+  },
+  "kavel-5-flipken": {
+   "bod": 110.0,
+   "aantal": 2
+  },
+  "kavel-6-slaghmoiljer": {
+   "bod": null,
+   "aantal": 0
+  },
+  "kavel-7-blout-tempelierken": {
+   "bod": null,
+   "aantal": 0
+  },
+  "kavel-8-marieken": {
+   "bod": 1111.0,
+   "aantal": 1
+  },
+  "kavel-9-ma-papau-en-de-rest": {
+   "bod": 350.0,
+   "aantal": 1
+  },
+  "kavel-10-grauisj-geschiljert": {
+   "bod": null,
+   "aantal": 0
+  },
+  "kavel-11-int-zwet": {
+   "bod": 120.0,
+   "aantal": 2
+  }
+ }
+}

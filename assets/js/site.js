@@ -96,6 +96,19 @@ if(lb){
 // Veiling: Lees meer / Minder tonen
 document.addEventListener('click',e=>{const b=e.target.closest('.lot-toggle');if(!b)return;const m=document.getElementById(b.getAttribute('aria-controls'));if(!m)return;const open=m.hidden;m.hidden=!open;b.setAttribute('aria-expanded',String(open));b.textContent=open?'Minder tonen':'Lees meer';});
 
+// Veiling: huidig bod per kavel (biedingen.json wordt elke paar minuten bijgewerkt door GitHub Actions)
+(()=>{const lots=[...document.querySelectorAll('.lot')];if(!lots.length)return;
+  const SRC=['https://raw.githubusercontent.com/Wachtelaer/RiddersindeWortelorde/main/assets/veiling/biedingen.json','assets/veiling/biedingen.json'];
+  const eur=n=>'€ '+new Intl.NumberFormat('nl-BE',{maximumFractionDigits:2}).format(n);
+  const show=data=>{lots.forEach(l=>{const a=l.querySelector('.lot-foot a[href*="/products/"]'),p=l.querySelector('.lot-price');if(!a||!p)return;
+      const h=a.getAttribute('href').split('/products/')[1].split(/[?#]/)[0],k=data.kavels&&data.kavels[h];
+      if(!p.dataset.start)p.dataset.start=p.innerHTML;
+      if(k&&k.bod&&k.aantal>0){p.innerHTML='<small>Huidig bod</small>'+eur(k.bod)+'<span class="lot-bids">'+k.aantal+(k.aantal==1?' bod':' biedingen')+'</span>';p.classList.add('has-bid');}
+      else{p.innerHTML=p.dataset.start;p.classList.remove('has-bid');}});};
+  const load=async()=>{for(const u of SRC){try{const r=await fetch(u+'?t='+Date.now(),{cache:'no-store'});if(r.ok){show(await r.json());return;}}catch(e){}}};
+  load();setInterval(load,60000);
+})();
+
 // Rustig invliegen bij scrollen
 const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
 $$('.reveal').forEach(el=>io.observe(el));

@@ -1,0 +1,32 @@
+name: Huidige biedingen ophalen
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"   # elke 5 minuten (GitHub kan dit soms wat vertragen)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: biedingen
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Biedingen ophalen
+        run: python3 scripts/biedingen.py
+      - name: Opslaan als er iets veranderd is
+        run: |
+          if git diff --quiet -- assets/veiling/biedingen.json && git ls-files --error-unmatch assets/veiling/biedingen.json >/dev/null 2>&1; then
+            echo "Niets nieuw"; exit 0
+          fi
+          git config user.name "biedingen-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/veiling/biedingen.json
+          git commit -m "Biedingen bijgewerkt"
+          git push
