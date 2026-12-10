@@ -322,3 +322,14 @@ footer ul{list-style:none;padding:0;margin:0;line-height:2}
 .coming-soon .btn-primary:hover{background:#fff}
 .lot-price .lot-bids{display:block;font-family:Inter,Arial,sans-serif;font-weight:400;font-size:.72rem;color:var(--muted);margin-top:3px}
 .lot-price.has-bid small{color:var(--carrot)}
+
+/* Veiling: inleiding en uitleg bieden */
+div.veiling-intro{max-width:72ch}
+div.veiling-intro p{margin:0 0 .9em}
+.veiling-bets{font-weight:600;color:var(--carrot-2)}
+.veiling-howto{margin-top:40px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px 28px;box-shadow:0 0 1px 1px rgba(0,0,0,.05)}
+.veiling-howto h2{margin-top:0;font-size:1.35rem}
+.veiling-howto h3{font-size:1.05rem;margin:1.3em 0 .4em;color:var(--carrot-2)}
+.veiling-howto ol,.veiling-howto ul{margin:0 0 .5em;padding-left:1.3em}
+.veiling-howto li{margin:.25em 0}
+.veiling-howto p{margin:0}
