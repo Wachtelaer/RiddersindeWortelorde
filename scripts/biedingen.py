@@ -29,7 +29,7 @@ OUT = pathlib.Path(__file__).resolve().parent.parent / "assets" / "veiling" / "b
 
 
 def fetch(p, v, a):
-    req = urllib.request.Request(URL.format(p=p, v=v, a=a), headers={"User-Agent": "Mozilla/5.0 (biedingen-site)"})
+    req = urllib.request.Request(URL.format(p=p, v=v, a=a), headers={"User-Agent": "biedingen-site/1.0 (riddersindewortelorde.be)"})
     with urllib.request.urlopen(req, timeout=20) as r:
         d = json.load(r)
     bids = d.get("auctionBiddings") or []

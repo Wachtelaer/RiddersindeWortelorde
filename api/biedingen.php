@@ -29,7 +29,7 @@ $KAVELS = [
 
 $old = is_file($cache) ? json_decode((string)file_get_contents($cache), true) : null;
 $codes = [];
-if ($old && isset($old['ts']) && time() - $old['ts'] < TTL && !isset($_GET['debug'])) {
+if ($old && isset($old['ts']) && time() - $old['ts'] < TTL) {
   echo json_encode($old['data'], JSON_UNESCAPED_UNICODE);
   exit;
 }
@@ -50,7 +50,8 @@ foreach ($KAVELS as $key => [$p, $v, $a]) {
   curl_setopt_array($ch, [
     CURLOPT_RETURNTRANSFER => true,
     CURLOPT_TIMEOUT        => 15,
-    CURLOPT_USERAGENT      => 'Mozilla/5.0 (biedingen-site)',
+    // geen browser-naam gebruiken: Shopify blokkeert servers die zich als browser voordoen
+    CURLOPT_USERAGENT      => 'biedingen-site/1.0 (riddersindewortelorde.be)',
     CURLOPT_FOLLOWLOCATION => true,
   ]);
   curl_multi_add_handle($mh, $ch);
