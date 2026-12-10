@@ -28,7 +28,8 @@ $KAVELS = [
 ];
 
 $old = is_file($cache) ? json_decode((string)file_get_contents($cache), true) : null;
-if ($old && isset($old['ts']) && time() - $old['ts'] < TTL) {
+$codes = [];
+if ($old && isset($old['ts']) && time() - $old['ts'] < TTL && !isset($_GET['debug'])) {
   echo json_encode($old['data'], JSON_UNESCAPED_UNICODE);
   exit;
 }
@@ -74,6 +75,7 @@ foreach ($handles as $key => $ch) {
   } else {
     // bij een fout de vorige waarde houden
     $fouten++;
+    $codes[$key] = $code . ' ' . curl_error($ch);
     $kavels[$key] = $old['data']['kavels'][$key] ?? ['bod' => null, 'aantal' => 0];
   }
   curl_multi_remove_handle($mh, $ch);
@@ -83,6 +85,7 @@ curl_multi_close($mh);
 
 $data = ['bijgewerkt' => gmdate('c'), 'kavels' => $kavels];
 if ($fouten) $data['fouten'] = $fouten;
+if ($fouten && isset($_GET['debug'])) $data['codes'] = $codes;
 file_put_contents($cache, json_encode(['ts' => time(), 'data' => $data], JSON_UNESCAPED_UNICODE), LOCK_EX);
 flock($lock, LOCK_UN);
 fclose($lock);
