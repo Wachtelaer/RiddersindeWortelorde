@@ -333,3 +333,5 @@ div.veiling-intro p{margin:0 0 .9em}
 .veiling-howto ol,.veiling-howto ul{margin:0 0 .5em;padding-left:1.3em}
 .veiling-howto li{margin:.25em 0}
 .veiling-howto p{margin:0}
+
+.veiling-end .cd-label small{display:block;font-size:.78rem;opacity:.75;margin-top:2px}

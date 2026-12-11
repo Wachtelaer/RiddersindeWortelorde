@@ -29,8 +29,9 @@ if(cd){
 // Veiling: aftelklok tot het einde van de veiling; daarna gaan de biedknoppen dicht
 const vc=$('#veilingCountdown');
 if(vc){
-  const end=new Date(vc.dataset.end);
-  const tick=()=>{const d=end-new Date();
+  const end=new Date(vc.dataset.end),start=vc.dataset.start?new Date(vc.dataset.start):null,lab=$('#veilingLabel');
+  const tick=()=>{const now=new Date(),pre=start&&now<start,d=(pre?start:end)-now;
+    if(lab)lab.innerHTML=pre?'De veiling start op<b>zaterdag 12 december 2026, 11.11 uur</b><small>Bieden kan tot zondag 7 februari 2027, 11.11 uur</small>':'Bieden kan tot<b>zondag 7 februari 2027, 11.11 uur</b><small>Gestart op zaterdag 12 december 2026, 11.11 uur</small>';
     if(d<=0){
       vc.innerHTML='<div style="min-width:auto"><strong>Afgelopen</strong><span>bedankt aan alle bieders</span></div>';
       $$('.lot-foot .btn').forEach(b=>{b.textContent='Afgelopen';b.removeAttribute('href');b.classList.add('is-closed');b.setAttribute('aria-disabled','true')});
