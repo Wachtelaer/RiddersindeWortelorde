@@ -1,13 +1,13 @@
 {
- "bijgewerkt": "2026-12-11T00:34:29+00:00",
+ "bijgewerkt": "2026-12-11T15:41:39+00:00",
  "kavels": {
   "kavel-1-appel-grien": {
    "bod": null,
    "aantal": 0
   },
   "kavel-2-hieele-hans-grien": {
-   "bod": 200.0,
-   "aantal": 1
+   "bod": null,
+   "aantal": 0
   },
   "kavel-3-oos-nienof": {
    "bod": null,
@@ -18,32 +18,32 @@
    "aantal": 0
   },
   "kavel-5-flipken": {
-   "bod": 110.0,
-   "aantal": 2
+   "bod": null,
+   "aantal": 0
   },
   "kavel-6-slaghmoiljer": {
    "bod": null,
    "aantal": 0
   },
   "kavel-7-blout-tempelierken": {
-   "bod": 150.0,
-   "aantal": 1
+   "bod": null,
+   "aantal": 0
   },
   "kavel-8-marieken": {
-   "bod": 1190.0,
-   "aantal": 3
+   "bod": null,
+   "aantal": 0
   },
   "kavel-9-ma-papau-en-de-rest": {
-   "bod": 350.0,
-   "aantal": 1
+   "bod": null,
+   "aantal": 0
   },
   "kavel-10-grauisj-geschiljert": {
    "bod": null,
    "aantal": 0
   },
   "kavel-11-int-zwet": {
-   "bod": 150.0,
-   "aantal": 3
+   "bod": null,
+   "aantal": 0
   }
  }
 }
