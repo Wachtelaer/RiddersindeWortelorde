@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-08T07:42:05+00:00",
+ "bijgewerkt": "2026-12-11T00:34:29+00:00",
  "kavels": {
   "kavel-1-appel-grien": {
    "bod": null,
@@ -26,12 +26,12 @@
    "aantal": 0
   },
   "kavel-7-blout-tempelierken": {
-   "bod": null,
-   "aantal": 0
+   "bod": 150.0,
+   "aantal": 1
   },
   "kavel-8-marieken": {
-   "bod": 1111.0,
-   "aantal": 1
+   "bod": 1190.0,
+   "aantal": 3
   },
   "kavel-9-ma-papau-en-de-rest": {
    "bod": 350.0,
@@ -42,8 +42,8 @@
    "aantal": 0
   },
   "kavel-11-int-zwet": {
-   "bod": 120.0,
-   "aantal": 2
+   "bod": 150.0,
+   "aantal": 3
   }
  }
 }
