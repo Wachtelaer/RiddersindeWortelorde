@@ -1,17 +1,17 @@
 {
- "bijgewerkt": "2026-12-12T23:25:28+00:00",
+ "bijgewerkt": "2026-12-14T01:48:55+00:00",
  "kavels": {
   "kavel-1-appel-grien": {
    "bod": 86.0,
    "aantal": 2
   },
   "kavel-2-hieele-hans-grien": {
-   "bod": 66.0,
-   "aantal": 1
+   "bod": 76.0,
+   "aantal": 2
   },
   "kavel-3-oos-nienof": {
-   "bod": 200.0,
-   "aantal": 7
+   "bod": 300.0,
+   "aantal": 9
   },
   "kavel-4-wettelmania": {
    "bod": 100.0,
@@ -22,8 +22,8 @@
    "aantal": 2
   },
   "kavel-6-slaghmoiljer": {
-   "bod": 130.0,
-   "aantal": 5
+   "bod": 200.0,
+   "aantal": 7
   },
   "kavel-7-blout-tempelierken": {
    "bod": null,
@@ -42,8 +42,8 @@
    "aantal": 0
   },
   "kavel-11-int-zwet": {
-   "bod": 66.0,
-   "aantal": 1
+   "bod": 90.0,
+   "aantal": 3
   }
  }
 }
