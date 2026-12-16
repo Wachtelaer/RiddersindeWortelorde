@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-14T01:48:55+00:00",
+ "bijgewerkt": "2026-12-16T17:06:12+00:00",
  "kavels": {
   "kavel-1-appel-grien": {
    "bod": 86.0,
@@ -22,8 +22,8 @@
    "aantal": 2
   },
   "kavel-6-slaghmoiljer": {
-   "bod": 200.0,
-   "aantal": 7
+   "bod": 222.0,
+   "aantal": 8
   },
   "kavel-7-blout-tempelierken": {
    "bod": null,
@@ -38,8 +38,8 @@
    "aantal": 1
   },
   "kavel-10-grauisj-geschiljert": {
-   "bod": null,
-   "aantal": 0
+   "bod": 70.0,
+   "aantal": 1
   },
   "kavel-11-int-zwet": {
    "bod": 90.0,
