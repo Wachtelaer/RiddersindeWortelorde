@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-17T23:53:40+00:00",
+ "bijgewerkt": "2026-12-18T15:26:43+00:00",
  "kavels": {
   "kavel-1-appel-grien": {
    "bod": 110.0,
@@ -30,20 +30,20 @@
    "aantal": 0
   },
   "kavel-8-marieken": {
-   "bod": 120.0,
-   "aantal": 5
+   "bod": 130.0,
+   "aantal": 6
   },
   "kavel-9-ma-papau-en-de-rest": {
    "bod": 66.0,
    "aantal": 1
   },
   "kavel-10-grauisj-geschiljert": {
-   "bod": 70.0,
-   "aantal": 1
+   "bod": 80.0,
+   "aantal": 2
   },
   "kavel-11-int-zwet": {
-   "bod": 90.0,
-   "aantal": 3
+   "bod": 100.0,
+   "aantal": 4
   }
  }
 }
