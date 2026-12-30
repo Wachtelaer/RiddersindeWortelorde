@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-29T01:13:53+00:00",
+ "bijgewerkt": "2026-12-30T22:52:17+00:00",
  "kavels": {
   "kavel-1-appel-grien": {
    "bod": 110.0,
@@ -10,8 +10,8 @@
    "aantal": 2
   },
   "kavel-3-oos-nienof": {
-   "bod": 300.0,
-   "aantal": 9
+   "bod": 350.0,
+   "aantal": 10
   },
   "kavel-4-wettelmania": {
    "bod": 100.0,
